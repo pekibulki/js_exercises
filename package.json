@@ -4,7 +4,8 @@
   "description": "javiscript exercises completed by me",
   "main": "async_await_retry.js",
   "scripts": {
-    "start": "node async_await_retry.js"
+    "start": "node async_await_retry.js",
+"lint": "eslint ."
   },
   "repository": {
     "type": "git",
@@ -17,5 +18,10 @@
   "bugs": {
     "url": "https://github.com/pekibulki/js_exercises/issues"
   },
-  "homepage": "https://github.com/pekibulki/js_exercises#readme"
+  "homepage": "https://github.com/pekibulki/js_exercises#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0"
+  }
 }
