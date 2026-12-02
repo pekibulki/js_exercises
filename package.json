@@ -1,0 +1,21 @@
+{
+  "name": "js_exercises",
+  "version": "1.0.0",
+  "description": "javiscript exercises completed by me",
+  "main": "async_await_retry.js",
+  "scripts": {
+    "start": "node async_await_retry.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pekibulki/js_exercises.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/pekibulki/js_exercises/issues"
+  },
+  "homepage": "https://github.com/pekibulki/js_exercises#readme"
+}
