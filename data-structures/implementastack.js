@@ -25,10 +25,11 @@ function clear(obj) {
 }
 
 const myStack = initStack();
-//push(myStack, 1);
-//push(myStack, 2);
-//clear(myStack);
-//console.log(myStack.collection);
-push(myStack, undefined);
+push(myStack, 1);
+push(myStack, 2);
+pop(myStack, 1);
+console.log(myStack.collection);
 console.log(peek(myStack));
+clear(myStack);
+push(myStack, undefined);
 console.log(isEmpty(myStack));
