@@ -32,4 +32,6 @@ const myQueue = initQueue();
 enqueue(myQueue, 1);
 enqueue(myQueue, 2);
 dequeue(myQueue);
+console.log(front(myQueue));
+console.log(isEmpty(myQueue));
 print(myQueue);
