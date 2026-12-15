@@ -4,8 +4,9 @@
   "description": "javiscript exercises completed by me",
   "main": "async_await_retry.js",
   "scripts": {
-    "start": "node async_await_retry.js",
-"lint": "eslint ."
+  "start": "node async_await_retry.js",
+  "lint": "eslint .",
+  "test": "node --test"
   },
   "repository": {
     "type": "git",
